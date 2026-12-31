@@ -587,3 +587,11 @@ footer{background:var(--navy-900);color:#9fb3e6;padding-block:56px calc(36px + e
 .ask-form .btn{min-height:44px;flex:none}
 @media (max-width:520px){.ask{left:0;right:0;bottom:0;width:auto;height:min(78dvh,620px);border-radius:20px 20px 0 0;border-bottom:0;z-index:62}.ask-form{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}}
 @media (max-width:420px){.install{right:max(84px,calc(env(safe-area-inset-right,0px) + 84px))}}
+
+/* Boutons de paiement en ligne */
+.plan .btn + .btn{margin-top:-6px}
+.pay-mini{display:flex;align-items:center;justify-content:center;min-height:44px;margin:auto 0 0;border-radius:999px;background:var(--grad);color:#fff;font:700 14px/1 var(--f-display);text-decoration:none}
+.ptable a.btn{margin-bottom:10px}
+.tiers div:has(.pay-mini){display:flex;flex-direction:column}
+.tiers div:has(.pay-mini) > :nth-last-child(2){margin-bottom:12px}
+.pay-line{margin-top:14px;font-size:15px;opacity:.85}
